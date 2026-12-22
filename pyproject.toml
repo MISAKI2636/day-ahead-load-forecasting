@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thesis-load-forecasting"
+version = "0.1.0"
+description = "Day-ahead aggregated electricity load forecasting for a graduation thesis."
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "scikit-learn>=1.4",
+  "statsmodels>=0.14",
+  "scipy>=1.12",
+  "matplotlib>=3.8",
+  "seaborn>=0.13"
+]
+
+[project.optional-dependencies]
+models = ["lightgbm>=4.3", "torch>=2.3"]
+explain = ["shap>=0.45"]
+holidays = ["holidays>=0.47"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

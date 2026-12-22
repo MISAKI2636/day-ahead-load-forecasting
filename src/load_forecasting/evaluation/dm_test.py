@@ -39,3 +39,4 @@ def diebold_mariano(
         "dm_stat": float(dm_stat),
         "p_value": float(p_value),
     }
+

@@ -26,3 +26,4 @@ def evaluate_common_segments(predictions: pd.DataFrame) -> dict[str, pd.DataFram
         "by_hour": evaluate_point_forecasts(segmented, group_cols=("model", "split", "hour")),
         "by_month": evaluate_point_forecasts(segmented, group_cols=("model", "split", "month")),
     }
+

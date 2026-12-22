@@ -123,3 +123,4 @@ def _clean_interval(
     u = np.asarray(upper, dtype=float)
     valid = np.isfinite(y) & np.isfinite(l) & np.isfinite(u)
     return y[valid], l[valid], u[valid]
+

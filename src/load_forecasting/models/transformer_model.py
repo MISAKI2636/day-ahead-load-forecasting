@@ -66,3 +66,4 @@ else:
     class LoadTransformer:  # type: ignore[no-redef]
         def __init__(self, *args, **kwargs) -> None:
             require_torch()
+

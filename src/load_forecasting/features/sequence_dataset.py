@@ -103,3 +103,4 @@ def _history_feature_frame(load_scaled: pd.Series) -> pd.DataFrame:
         },
         index=index,
     )
+

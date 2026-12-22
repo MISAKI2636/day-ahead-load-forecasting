@@ -151,3 +151,4 @@ def _last_sunday(year: int, month: int) -> date:
     while day.weekday() != 6:
         day -= timedelta(days=1)
     return day
+

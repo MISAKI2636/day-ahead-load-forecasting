@@ -208,3 +208,4 @@ def save_hourly_load(hourly: pd.DataFrame, config: Config) -> Path:
     output_path = ensure_parent(config.data.hourly_aggregate_path)
     hourly.to_csv(output_path, index=False, encoding="utf-8")
     return output_path
+

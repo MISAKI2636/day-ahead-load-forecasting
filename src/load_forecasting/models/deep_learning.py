@@ -190,3 +190,4 @@ def _predict_long(model, data: SequenceData, indices: np.ndarray, model_name: st
                 }
             )
     return pd.DataFrame(rows)
+
