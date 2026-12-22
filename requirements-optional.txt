@@ -1,0 +1,4 @@
+lightgbm>=4.3
+torch>=2.3
+holidays>=0.47
+shap>=0.45

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "raw_path": "electricityloaddiagrams20112014/LD2011_2014.txt",
+    "client_summary_path": "data/processed/client_summary.csv",
+    "selected_clients_path": "data/processed/selected_clients.csv",
+    "hourly_aggregate_path": "data/processed/hourly_aggregate.csv",
+    "model_dataset_path": "data/processed/model_dataset.csv",
+    "profile_path": "outputs/tables/data_profile.json",
+    "study_start": "2012-01-01 00:00:00",
+    "train_end": "2013-12-31 23:00:00",
+    "val_end": "2014-06-30 23:00:00",
+    "test_end": "2014-12-31 23:00:00",
+    "chunksize": 5000,
+    "max_zero_ratio_after_start": 0.2,
+    "max_consecutive_zero_hours": 720,
+    "aggregate_mode": "hourly_total_kwh"
+  },
+  "features": {
+    "forecast_hour": 0,
+    "input_window_hours": 168,
+    "horizon_hours": 24,
+    "lags": [1, 2, 3, 24, 48, 72, 168, 336],
+    "rolling_windows": [6, 24, 168]
+  },
+  "models": {
+    "random_seed": 2026,
+    "gbm_engine": "auto",
+    "use_train_val_for_final": true,
+    "statistical_alpha": 1.0,
+    "deep_epochs": 40,
+    "deep_batch_size": 64,
+    "deep_learning_rate": 0.001,
+    "deep_patience": 6,
+    "deep_hidden_dim": 64,
+    "lstm_layers": 1,
+    "transformer_d_model": 64,
+    "transformer_heads": 4,
+    "transformer_layers": 2,
+    "dropout": 0.1,
+    "device": "auto"
+  }
+}
